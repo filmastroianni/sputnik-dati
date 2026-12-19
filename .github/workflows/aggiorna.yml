@@ -1,0 +1,31 @@
+name: Aggiorna mappa Sputnik
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - "dati/note.csv"
+      - "config/**"
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python script/aggiorna.py
+      - name: Salva i nuovi dati
+        run: |
+          git config user.name "sputnik-bot"
+          git config user.email "sputnik-bot@users.noreply.github.com"
+          git add dati/
+          git diff --cached --quiet || git commit -m "Dati aggiornati al $(date +%d/%m/%Y)"
+          git push
