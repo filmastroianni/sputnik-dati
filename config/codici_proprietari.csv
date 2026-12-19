@@ -1,0 +1,133 @@
+codice,iso3,descrizione
+US,USA,Stati Uniti
+PRC,CHN,Cina
+CIS,RUS,Russia (ex URSS / CSI)
+UK,GBR,Regno Unito
+FR,FRA,Francia
+GER,DEU,Germania
+IT,ITA,Italia
+SPN,ESP,Spagna
+JPN,JPN,Giappone
+IND,IND,India
+KOR,KOR,Corea del Sud
+NKOR,PRK,Corea del Nord
+ROC,TWN,Taiwan
+CA,CAN,Canada
+AUS,AUS,Australia
+NZ,NZL,Nuova Zelanda
+BRAZ,BRA,Brasile
+ARGN,ARG,Argentina
+MEX,MEX,Messico
+CHLE,CHL,Cile
+PERU,PER,Perù
+COL,COL,Colombia
+ECU,ECU,Ecuador
+BOL,BOL,Bolivia
+VENZ,VEN,Venezuela
+URY,URY,Uruguay
+PRY,PRY,Paraguay
+GUAT,GTM,Guatemala
+CRI,CRI,Costa Rica
+ISRA,ISR,Israele
+TURK,TUR,Turchia
+UAE,ARE,Emirati Arabi Uniti
+SAUD,SAU,Arabia Saudita
+QAT,QAT,Qatar
+KWT,KWT,Kuwait
+IRAN,IRN,Iran
+IRAQ,IRQ,Iraq
+JOR,JOR,Giordania
+EGYP,EGY,Egitto
+ALG,DZA,Algeria
+MA,MAR,Marocco
+TUN,TUN,Tunisia
+NIG,NGA,Nigeria
+SAFR,ZAF,Sudafrica
+KEN,KEN,Kenya
+ETH,ETH,Etiopia
+GHA,GHA,Ghana
+ANG,AGO,Angola
+RWA,RWA,Ruanda
+SDN,SDN,Sudan
+ZIMB,ZWE,Zimbabwe
+DJI,DJI,Gibuti
+MUS,MUS,Mauritius
+PAKI,PAK,Pakistan
+BGD,BGD,Bangladesh
+LKA,LKA,Sri Lanka
+NPL,NPL,Nepal
+BHUT,BTN,Bhutan
+THAI,THA,Thailandia
+VTNM,VNM,Vietnam
+LAOS,LAO,Laos
+MALA,MYS,Malesia
+SING,SGP,Singapore
+INDO,IDN,Indonesia
+RP,PHL,Filippine
+MMR,MMR,Myanmar
+MNG,MNG,Mongolia
+KAZ,KAZ,Kazakistan
+AZER,AZE,Azerbaigian
+ARM,ARM,Armenia
+TMMC,TKM,Turkmenistan/Monaco (attribuito al Turkmenistan)
+UKR,UKR,Ucraina
+BELA,BLR,Bielorussia
+POL,POL,Polonia
+CZCH,CZE,Repubblica Ceca
+SVK,SVK,Slovacchia
+HUN,HUN,Ungheria
+ROM,ROU,Romania
+BUL,BGR,Bulgaria
+GREC,GRC,Grecia
+SVN,SVN,Slovenia
+LTU,LTU,Lituania
+LATV,LVA,Lettonia
+EST,EST,Estonia
+FIN,FIN,Finlandia
+SWED,SWE,Svezia
+NOR,NOR,Norvegia
+DEN,DNK,Danimarca
+NETH,NLD,Paesi Bassi
+BEL,BEL,Belgio
+LUXE,LUX,Lussemburgo
+SWTZ,CHE,Svizzera
+ASRA,AUT,Austria
+POR,PRT,Portogallo
+IRL,IRL,Irlanda
+MDA,MDA,Moldavia
+VAT,VAT,Santa Sede
+BERM,BMU,Bermuda
+EUTE,FRA,Eutelsat (sede in Francia)
+SES,LUX,SES (sede in Lussemburgo)
+O3B,LUX,O3b (gruppo SES)
+ITSO,USA,Intelsat (sede operativa negli USA)
+IM,GBR,Inmarsat (sede nel Regno Unito)
+IRID,USA,Iridium
+GLOB,USA,Globalstar
+ORB,USA,Orbcomm
+AB,SAU,Arabsat (sede a Riad)
+AC,CHN,AsiaSat (Hong Kong)
+ESA,SOVRA,Agenzia Spaziale Europea
+EUME,SOVRA,EUMETSAT
+ESRO,SOVRA,ESRO
+NATO,SOVRA,NATO
+ISS,SOVRA,Stazione Spaziale Internazionale
+FGER,SOVRA,Francia/Germania
+FRIT,SOVRA,Francia/Italia
+CHBZ,SOVRA,Cina/Brasile
+USBZ,SOVRA,USA/Brasile
+GRSA,SOVRA,Grecia/Arabia Saudita
+SGJP,SOVRA,Singapore/Giappone
+STCT,SOVRA,Singapore/Taiwan
+PRES,SOVRA,Cina/ESA
+RASC,SOVRA,RascomStar-QAF
+TBD,IGNORA,Da determinare
+UNK,IGNORA,Sconosciuto
+SKOR,KOR,Corea del Sud
+NICO,GBR,New ICO (sede a Londra)
+ABS,SOVRA,ABS (Bermuda/Hong Kong)
+HRV,HRV,Croazia
+BWA,BWA,Botswana
+BHR,BHR,Bahrein
+SLB,SLB,Isole Salomone
+MNE,MNE,Montenegro
