@@ -1,250 +1,250 @@
 iso3,paese,blocco,ue,llm_totale,llm_12_mesi,ai_totale,llm_ultimo_modello,llm_ultimo_org,llm_ultimo_data,sat_attivi,sat_megacostellazioni,sat_esclusi_mega,sat_var_settimana,nota_settimana,aggiornato_al
-AFG,Afghanistan,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ALB,Albania,Alleati USA,no,0,0,0,,,,0,0,0,,,19/12/2026
-DZA,Algeria,Altri,no,0,0,0,,,,6,0,6,,,19/12/2026
-AND,Andorra,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-AGO,Angola,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-AIA,Anguilla,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ATG,Antigua e Barbuda,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SAU,Arabia Saudita,BRICS+,no,7,0,9,LongVU,"Meta AI,King Abdullah University of Science and Technology (KAUST),Korea University",22/10/2024,25,0,25,,,19/12/2026
-ARG,Argentina,Altri,no,0,0,0,,,,30,0,30,,,19/12/2026
-ARM,Armenia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ABW,Aruba,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-AUS,Australia,Alleati USA,no,2,0,11,Harrison.rad.1,Harrison.ai,05/09/2024,31,0,31,,,19/12/2026
-AUT,Austria,Unione Europea,sì,6,0,6,xLSTM 1.4B,Johannes Kepler University Linz,07/05/2024,3,0,3,,,19/12/2026
-AZE,Azerbaigian,Altri,no,0,0,0,,,,4,0,4,,,19/12/2026
-BHS,Bahamas,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BHR,Bahrein,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-BGD,Bangladesh,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-BRB,Barbados,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BEL,Belgio,Unione Europea,sì,0,0,0,,,,10,0,10,,,19/12/2026
-BLZ,Belize,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BEN,Benin,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BMU,Bermuda,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BTN,Bhutan,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BLR,Bielorussia,Altri,no,0,0,0,,,,4,0,4,,,19/12/2026
-MMR,Birmania,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BOL,Bolivia,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-BIH,Bosnia-Erzegovina,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BWA,Botswana,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-BRA,Brasile,BRICS+,no,0,0,0,,,,14,0,14,,,19/12/2026
-BRN,Brunei,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BGR,Bulgaria,Unione Europea,sì,1,0,1,MamayLM,"INSAIT,ETH Zurich",23/04/2025,6,0,6,,,19/12/2026
-BFA,Burkina Faso,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BDI,Burundi,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-KHM,Cambogia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CMR,Camerun,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CAN,Canada,Alleati USA,no,35,2,70,North Mini Code,Cohere,09/06/2026,57,0,57,,,19/12/2026
-CPV,Capo Verde,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CZE,Cechia,Unione Europea,sì,0,0,0,,,,3,0,3,,,19/12/2026
-TCD,Ciad,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CHL,Cile,Altri,no,0,0,0,,,,3,0,3,,,19/12/2026
-CHN,Cina,Cina,no,559,72,812,Qwen4-35B-A3B,Alibaba,04/12/2026,1653,554,1099,,,19/12/2026
-CYP,Cipro,Unione Europea,sì,0,0,0,,,,0,0,0,,,19/12/2026
-COL,Colombia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-COM,Comore,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-COG,Congo,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PRK,Corea del Nord,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-KOR,Corea del Sud,Alleati USA,no,52,11,65,Motif-3,Motif Technologies,07/08/2026,77,0,77,,,19/12/2026
-CRI,Costa Rica,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CIV,Costa d'Avorio,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-HRV,Croazia,Unione Europea,sì,0,0,1,,,,1,0,1,,,19/12/2026
-CUB,Cuba,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CUW,Curaçao,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-DNK,Danimarca,Unione Europea,sì,0,0,3,,,,6,0,6,,,19/12/2026
-DMA,Dominica,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ECU,Ecuador,Altri,no,0,0,0,,,,2,0,2,,,19/12/2026
-EGY,Egitto,BRICS+,no,0,0,0,,,,10,0,10,,,19/12/2026
-SLV,El Salvador,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ARE,Emirati Arabi Uniti,BRICS+,no,15,0,17,K2 Think,"Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),G42",09/09/2025,24,0,24,,,19/12/2026
-ERI,Eritrea,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-EST,Estonia,Unione Europea,sì,0,0,0,,,,0,0,0,,,19/12/2026
-SWZ,Eswatini,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ETH,Etiopia,BRICS+,no,0,0,0,,,,1,0,1,,,19/12/2026
-FJI,Figi,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PHL,Filippine,Altri,no,0,0,0,,,,2,0,2,,,19/12/2026
-FIN,Finlandia,Unione Europea,sì,3,0,3,Viking,"Silo AI,University of Turku",04/04/2024,32,0,32,,,19/12/2026
-FRA,Francia,Unione Europea,sì,65,5,83,Mistral 5 Flash Preview,"Mistral AI,Nvidia",17/12/2026,105,0,105,,,19/12/2026
-GAB,Gabon,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GMB,Gambia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GEO,Georgia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SGS,Georgia del Sud e Isole Sandwich Australi,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-DEU,Germania,Unione Europea,sì,9,1,45,FLUX 3 Action,Black Forest Labs,22/09/2026,80,0,80,,,19/12/2026
-GHA,Ghana,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-JAM,Giamaica,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-JPN,Giappone,Alleati USA,no,20,0,30,Llama-Primus-Nemotron-70B,Trend Micro,21/04/2025,154,0,154,,,19/12/2026
-GIB,Gibilterra,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-DJI,Gibuti,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-JOR,Giordania,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-GRC,Grecia,Unione Europea,sì,1,0,1,Aeneas,"Google DeepMind,University of Nottingham,University of Warwick,Athens University of Economics and Business,Google,University of Oxford",23/07/2025,24,0,24,,,19/12/2026
-GRD,Grenada,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GRL,Groenlandia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GLP,Guadalupa,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GUM,Guam,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GTM,Guatemala,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GGY,Guernsey,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GIN,Guinea,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GNQ,Guinea equatoriale,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GNB,Guinea-Bissau,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GUY,Guyana,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GUF,Guyana francese,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-HTI,Haiti,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-HND,Honduras,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-HKG,Hong Kong,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-IND,India,BRICS+,no,10,0,20,Gemma2 9B CPT Sahabat-AI,"Indosat,Tech Mahindra,AI Singapore,GoTo",14/11/2024,80,0,80,,,19/12/2026
-IDN,Indonesia,BRICS+,no,1,0,1,Gemma2 9B CPT Sahabat-AI,"Indosat,Tech Mahindra,AI Singapore,GoTo",14/11/2024,10,0,10,,,19/12/2026
-IRN,Iran,BRICS+,no,0,0,1,,,,11,0,11,,,19/12/2026
-IRQ,Iraq,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-IRL,Irlanda,Unione Europea,sì,0,0,0,,,,0,0,0,,,19/12/2026
-ISL,Islanda,Alleati USA,no,0,0,2,,,,0,0,0,,,19/12/2026
-BVT,Isola Bouvet,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NFK,Isola Norfolk,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-IMN,Isola di Man,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CXR,Isola di Natale,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CYM,Isole Cayman,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CCK,Isole Cocos (Keeling),Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-COK,Isole Cook,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-FLK,Isole Falkland (Malvine),Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-FRO,Isole Fær Øer,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-HMD,Isole Heard e McDonald,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MNP,Isole Marianne Settentrionali,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MHL,Isole Marshall,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SLB,Isole Salomone,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-TCA,Isole Turks e Caicos,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-VGB,"Isole Vergini, Regno Unito",Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-VIR,"Isole Vergini, U.S.A.",Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-UMI,Isole minori esterne degli Stati Uniti d'America,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ALA,Isole Åland,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ISR,Israele,Alleati USA,no,11,0,23,Jamba 1.6 Mini,AI21 Labs,06/03/2025,20,0,20,,,19/12/2026
-ITA,Italia,Unione Europea,sì,0,0,7,,,,92,0,92,,"Esempio: scrivi qui il tuo commento della settimana, oppure cancella questa riga",19/12/2026
-JEY,Jersey,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-KAZ,Kazakistan,Altri,no,0,0,0,,,,6,0,6,,,19/12/2026
-KEN,Kenya,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-KGZ,Kirghizistan,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-KIR,Kiribati,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-XKX,Kosovo,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-KWT,Kuwait,Altri,no,0,0,0,,,,2,0,2,,,19/12/2026
-LAO,Laos,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-LSO,Lesotho,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-LVA,Lettonia,Unione Europea,sì,0,0,0,,,,0,0,0,,,19/12/2026
-LBN,Libano,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-LBR,Liberia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-LBY,Libia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-LIE,Liechtenstein,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-LTU,Lituania,Unione Europea,sì,0,0,0,,,,2,0,2,,,19/12/2026
-LUX,Lussemburgo,Unione Europea,sì,0,0,1,,,,81,0,81,,,19/12/2026
-MAC,Macao,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MKD,Macedonia del Nord,Alleati USA,no,0,0,0,,,,0,0,0,,,19/12/2026
-MDG,Madagascar,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MWI,Malawi,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MYS,Malaysia,Altri,no,0,0,0,,,,7,0,7,,,19/12/2026
-MDV,Maldive,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MLI,Mali,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MLT,Malta,Unione Europea,sì,0,0,0,,,,0,0,0,,,19/12/2026
-MAR,Marocco,Altri,no,0,0,0,,,,4,0,4,,,19/12/2026
-MTQ,Martinica,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MRT,Mauritania,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MUS,Maurizio,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MYT,Mayotte,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MEX,Messico,Altri,no,0,0,0,,,,4,0,4,,,19/12/2026
-FSM,Micronesia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MDA,Moldavia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MCO,Monaco,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MNG,Mongolia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MNE,Montenegro,Alleati USA,no,0,0,0,,,,1,0,1,,,19/12/2026
-MSR,Montserrat,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MOZ,Mozambico,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NAM,Namibia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NRU,Nauru,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NPL,Nepal,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NIC,Nicaragua,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NER,Niger,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NGA,Nigeria,Altri,no,0,0,0,,,,3,0,3,,,19/12/2026
-NIU,Niue,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NOR,Norvegia,Alleati USA,no,0,0,0,,,,20,0,20,,,19/12/2026
-NCL,Nuova Caledonia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NZL,Nuova Zelanda,Alleati USA,no,0,0,0,,,,1,0,1,,,19/12/2026
-OMN,Oman,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-NLD,Paesi Bassi,Unione Europea,sì,9,0,14,StarCoder,"Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich",09/05/2023,9,0,9,,,19/12/2026
-BES,Paesi Bassi caraibici,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PAK,Pakistan,Altri,no,0,0,0,,,,8,0,8,,,19/12/2026
-PLW,Palau,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PSE,Palestina,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PAN,Panama,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PNG,Papua Nuova Guinea,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PRY,Paraguay,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PER,Perù,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-PCN,Pitcairn,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-PYF,Polinesia francese,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-POL,Polonia,Unione Europea,sì,5,0,6,Lapa LLM,"Ukrainian Catholic University,Igor Sikorsky Kyiv Polytechnic Institute,AGH University of Krakow,Lviv Polytechnic",25/10/2025,15,0,15,,,19/12/2026
-PRT,Portogallo,Unione Europea,sì,0,0,0,,,,13,0,13,,,19/12/2026
-PRI,Portorico,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-QAT,Qatar,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-GBR,Regno Unito,Alleati USA,no,42,1,114,DiffusionGemma 26B-A4B,DeepMind,10/06/2026,747,683,64,,,19/12/2026
-COD,Rep. Dem. del Congo,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-CAF,Repubblica Centrafricana,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-DOM,Repubblica Dominicana,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-REU,Riunione,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ROU,Romania,Unione Europea,sì,0,0,0,,,,1,0,1,,,19/12/2026
-RWA,Ruanda,Altri,no,0,0,0,,,,7,0,7,,,19/12/2026
-RUS,Russia,Russia,no,21,0,26,GigaEmbeddings,"Sber,Moscow Institute of Physics and Technology",25/09/2025,411,0,411,,,19/12/2026
-ESH,Sahara occidentale,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-KNA,Saint Kitts e Nevis,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-LCA,Saint Lucia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-VCT,Saint Vincent e Grenadine,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-BLM,Saint-Barthélemy,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-MAF,Saint-Martin (Francia),Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SPM,Saint-Pierre e Miquelon,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-WSM,Samoa,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ASM,Samoa americane,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SMR,San Marino,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SHN,"Sant'Elena, Ascensione e Tristan da Cunha",Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-VAT,Santa Sede (Stato della Città del Vaticano),Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SEN,Senegal,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SRB,Serbia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SYC,Seychelles,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SLE,Sierra Leone,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SGP,Singapore,Altri,no,27,1,42,MolmoAct 2,"Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",05/04/2026,19,0,19,,,19/12/2026
-SXM,Sint Maarten (Olanda),Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SYR,Siria,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SVK,Slovacchia,Unione Europea,sì,0,0,0,,,,2,0,2,,,19/12/2026
-SVN,Slovenia,Unione Europea,sì,0,0,0,,,,3,0,3,,,19/12/2026
-SOM,Somalia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ESP,Spagna,Unione Europea,sì,5,0,8,Brain2Qwerty,"Meta AI,Universite de Technologie de Compiègne – CNRS,Basque Center on Cognition",18/02/2025,59,0,59,,,19/12/2026
-LKA,Sri Lanka,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-USA,Stati Uniti,USA,no,655,126,1114,Muse Glimmer 1.5,Meta AI,18/12/2026,13344,11569,1775,,,19/12/2026
-ZAF,Sudafrica,BRICS+,no,0,0,0,,,,2,0,2,,,19/12/2026
-SDN,Sudan,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SSD,Sudan del sud,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SUR,Suriname,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SJM,Svalbard e Jan Mayen,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-SWE,Svezia,Unione Europea,sì,3,0,12,LearnLM-Tutor,"Google Research,Google DeepMind,Google,Arizona State University,Lund University,University of Oxford",14/05/2024,3,0,3,,,19/12/2026
-CHE,Svizzera,Altri,no,6,0,20,Apertus 8B,"ETH Zurich,Ecole Polytechnique F´ed´erale de Lausanne (EPFL),Swiss National Supercomputing Centre (CSCS),Swisscom",02/09/2025,8,0,8,,,19/12/2026
-STP,São Tomé e Príncipe,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TJK,Tagikistan,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TWN,Taiwan,Alleati USA,no,7,0,10,FoxBrain,Foxconn,10/03/2025,29,0,29,,,19/12/2026
-TZA,Tanzania,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ATF,Territori francesi meridionali,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-IOT,Territorio britannico dell'Oceano Indiano,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-THA,Thailandia,Altri,no,13,0,13,Typhoon 2.1 Gemma 4B,Typhoon / SCB 10X,05/05/2025,6,0,6,,,19/12/2026
-TLS,Timor Est,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TGO,Togo,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TKL,Tokelau,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TON,Tonga,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TTO,Trinidad e Tobago,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TUN,Tunisia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-TUR,Turchia,Alleati USA,no,0,0,0,,,,40,0,40,,,19/12/2026
-TKM,Turkmenistan,Altri,no,0,0,0,,,,1,0,1,,,19/12/2026
-TUV,Tuvalu,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-UKR,Ucraina,Altri,no,1,0,1,Lapa LLM,"Ukrainian Catholic University,Igor Sikorsky Kyiv Polytechnic Institute,AGH University of Krakow,Lviv Polytechnic",25/10/2025,2,0,2,,,19/12/2026
-UGA,Uganda,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-HUN,Ungheria,Unione Europea,sì,1,0,1,PULI GPTrio,Hungarian Research Centre for Linguistics,23/08/2023,4,0,4,,,19/12/2026
-URY,Uruguay,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-UZB,Uzbekistan,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-VUT,Vanuatu,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-VEN,Venezuela,Altri,no,0,0,0,,,,2,0,2,,,19/12/2026
-VNM,Vietnam,Altri,no,0,0,1,,,,4,0,4,,,19/12/2026
-WLF,Wallis e Futuna,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-YEM,Yemen,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ZMB,Zambia,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
-ZWE,Zimbabwe,Altri,no,0,0,0,,,,0,0,0,,,19/12/2026
+AFG,Afghanistan,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ALB,Albania,Alleati USA,no,0,0,0,,,,0,0,0,,,20/12/2026
+DZA,Algeria,Altri,no,0,0,0,,,,6,0,6,,,20/12/2026
+AND,Andorra,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+AGO,Angola,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+AIA,Anguilla,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ATG,Antigua e Barbuda,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SAU,Arabia Saudita,BRICS+,no,7,0,9,LongVU,"Meta AI,King Abdullah University of Science and Technology (KAUST),Korea University",22/10/2024,25,0,25,,,20/12/2026
+ARG,Argentina,Altri,no,0,0,0,,,,30,0,30,,,20/12/2026
+ARM,Armenia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ABW,Aruba,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+AUS,Australia,Alleati USA,no,2,0,11,Harrison.rad.1,Harrison.ai,05/09/2024,31,0,31,,,20/12/2026
+AUT,Austria,Unione Europea,sì,6,0,6,xLSTM 1.4B,Johannes Kepler University Linz,07/05/2024,3,0,3,,,20/12/2026
+AZE,Azerbaigian,Altri,no,0,0,0,,,,4,0,4,,,20/12/2026
+BHS,Bahamas,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BHR,Bahrein,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+BGD,Bangladesh,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+BRB,Barbados,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BEL,Belgio,Unione Europea,sì,0,0,0,,,,10,0,10,,,20/12/2026
+BLZ,Belize,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BEN,Benin,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BMU,Bermuda,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BTN,Bhutan,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BLR,Bielorussia,Altri,no,0,0,0,,,,4,0,4,,,20/12/2026
+MMR,Birmania,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BOL,Bolivia,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+BIH,Bosnia-Erzegovina,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BWA,Botswana,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+BRA,Brasile,BRICS+,no,0,0,0,,,,14,0,14,,,20/12/2026
+BRN,Brunei,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BGR,Bulgaria,Unione Europea,sì,1,0,1,MamayLM,"INSAIT,ETH Zurich",23/04/2025,6,0,6,,,20/12/2026
+BFA,Burkina Faso,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BDI,Burundi,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+KHM,Cambogia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CMR,Camerun,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CAN,Canada,Alleati USA,no,35,2,70,North Mini Code,Cohere,09/06/2026,57,0,57,,,20/12/2026
+CPV,Capo Verde,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CZE,Cechia,Unione Europea,sì,0,0,0,,,,3,0,3,,,20/12/2026
+TCD,Ciad,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CHL,Cile,Altri,no,0,0,0,,,,3,0,3,,,20/12/2026
+CHN,Cina,Cina,no,559,72,812,Qwen4-35B-A3B,Alibaba,04/12/2026,1654,554,1100,,,20/12/2026
+CYP,Cipro,Unione Europea,sì,0,0,0,,,,0,0,0,,,20/12/2026
+COL,Colombia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+COM,Comore,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+COG,Congo,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PRK,Corea del Nord,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+KOR,Corea del Sud,Alleati USA,no,52,11,65,Motif-3,Motif Technologies,07/08/2026,77,0,77,,,20/12/2026
+CRI,Costa Rica,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CIV,Costa d'Avorio,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+HRV,Croazia,Unione Europea,sì,0,0,1,,,,1,0,1,,,20/12/2026
+CUB,Cuba,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CUW,Curaçao,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+DNK,Danimarca,Unione Europea,sì,0,0,3,,,,6,0,6,,,20/12/2026
+DMA,Dominica,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ECU,Ecuador,Altri,no,0,0,0,,,,2,0,2,,,20/12/2026
+EGY,Egitto,BRICS+,no,0,0,0,,,,10,0,10,,,20/12/2026
+SLV,El Salvador,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ARE,Emirati Arabi Uniti,BRICS+,no,15,0,17,K2 Think,"Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),G42",09/09/2025,24,0,24,,,20/12/2026
+ERI,Eritrea,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+EST,Estonia,Unione Europea,sì,0,0,0,,,,0,0,0,,,20/12/2026
+SWZ,Eswatini,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ETH,Etiopia,BRICS+,no,0,0,0,,,,1,0,1,,,20/12/2026
+FJI,Figi,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PHL,Filippine,Altri,no,0,0,0,,,,2,0,2,,,20/12/2026
+FIN,Finlandia,Unione Europea,sì,3,0,3,Viking,"Silo AI,University of Turku",04/04/2024,32,0,32,,,20/12/2026
+FRA,Francia,Unione Europea,sì,65,5,83,Mistral 5 Flash Preview,"Mistral AI,Nvidia",17/12/2026,105,0,105,,,20/12/2026
+GAB,Gabon,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GMB,Gambia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GEO,Georgia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SGS,Georgia del Sud e Isole Sandwich Australi,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+DEU,Germania,Unione Europea,sì,9,1,45,FLUX 3 Action,Black Forest Labs,22/09/2026,80,0,80,,,20/12/2026
+GHA,Ghana,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+JAM,Giamaica,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+JPN,Giappone,Alleati USA,no,20,0,30,Llama-Primus-Nemotron-70B,Trend Micro,21/04/2025,154,0,154,,,20/12/2026
+GIB,Gibilterra,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+DJI,Gibuti,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+JOR,Giordania,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+GRC,Grecia,Unione Europea,sì,1,0,1,Aeneas,"Google DeepMind,University of Nottingham,University of Warwick,Athens University of Economics and Business,Google,University of Oxford",23/07/2025,24,0,24,,,20/12/2026
+GRD,Grenada,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GRL,Groenlandia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GLP,Guadalupa,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GUM,Guam,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GTM,Guatemala,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GGY,Guernsey,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GIN,Guinea,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GNQ,Guinea equatoriale,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GNB,Guinea-Bissau,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GUY,Guyana,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GUF,Guyana francese,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+HTI,Haiti,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+HND,Honduras,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+HKG,Hong Kong,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+IND,India,BRICS+,no,10,0,20,Gemma2 9B CPT Sahabat-AI,"Indosat,Tech Mahindra,AI Singapore,GoTo",14/11/2024,80,0,80,,,20/12/2026
+IDN,Indonesia,BRICS+,no,1,0,1,Gemma2 9B CPT Sahabat-AI,"Indosat,Tech Mahindra,AI Singapore,GoTo",14/11/2024,10,0,10,,,20/12/2026
+IRN,Iran,BRICS+,no,0,0,1,,,,11,0,11,,,20/12/2026
+IRQ,Iraq,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+IRL,Irlanda,Unione Europea,sì,0,0,0,,,,0,0,0,,,20/12/2026
+ISL,Islanda,Alleati USA,no,0,0,2,,,,0,0,0,,,20/12/2026
+BVT,Isola Bouvet,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NFK,Isola Norfolk,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+IMN,Isola di Man,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CXR,Isola di Natale,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CYM,Isole Cayman,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CCK,Isole Cocos (Keeling),Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+COK,Isole Cook,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+FLK,Isole Falkland (Malvine),Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+FRO,Isole Fær Øer,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+HMD,Isole Heard e McDonald,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MNP,Isole Marianne Settentrionali,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MHL,Isole Marshall,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SLB,Isole Salomone,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+TCA,Isole Turks e Caicos,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+VGB,"Isole Vergini, Regno Unito",Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+VIR,"Isole Vergini, U.S.A.",Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+UMI,Isole minori esterne degli Stati Uniti d'America,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ALA,Isole Åland,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ISR,Israele,Alleati USA,no,11,0,23,Jamba 1.6 Mini,AI21 Labs,06/03/2025,20,0,20,,,20/12/2026
+ITA,Italia,Unione Europea,sì,0,0,7,,,,92,0,92,,"Esempio: scrivi qui il tuo commento della settimana, oppure cancella questa riga",20/12/2026
+JEY,Jersey,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+KAZ,Kazakistan,Altri,no,0,0,0,,,,6,0,6,,,20/12/2026
+KEN,Kenya,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+KGZ,Kirghizistan,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+KIR,Kiribati,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+XKX,Kosovo,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+KWT,Kuwait,Altri,no,0,0,0,,,,2,0,2,,,20/12/2026
+LAO,Laos,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+LSO,Lesotho,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+LVA,Lettonia,Unione Europea,sì,0,0,0,,,,0,0,0,,,20/12/2026
+LBN,Libano,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+LBR,Liberia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+LBY,Libia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+LIE,Liechtenstein,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+LTU,Lituania,Unione Europea,sì,0,0,0,,,,2,0,2,,,20/12/2026
+LUX,Lussemburgo,Unione Europea,sì,0,0,1,,,,81,0,81,,,20/12/2026
+MAC,Macao,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MKD,Macedonia del Nord,Alleati USA,no,0,0,0,,,,0,0,0,,,20/12/2026
+MDG,Madagascar,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MWI,Malawi,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MYS,Malaysia,Altri,no,0,0,0,,,,7,0,7,,,20/12/2026
+MDV,Maldive,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MLI,Mali,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MLT,Malta,Unione Europea,sì,0,0,0,,,,0,0,0,,,20/12/2026
+MAR,Marocco,Altri,no,0,0,0,,,,4,0,4,,,20/12/2026
+MTQ,Martinica,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MRT,Mauritania,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MUS,Maurizio,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MYT,Mayotte,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MEX,Messico,Altri,no,0,0,0,,,,4,0,4,,,20/12/2026
+FSM,Micronesia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MDA,Moldavia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MCO,Monaco,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MNG,Mongolia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MNE,Montenegro,Alleati USA,no,0,0,0,,,,1,0,1,,,20/12/2026
+MSR,Montserrat,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MOZ,Mozambico,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NAM,Namibia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NRU,Nauru,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NPL,Nepal,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NIC,Nicaragua,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NER,Niger,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NGA,Nigeria,Altri,no,0,0,0,,,,3,0,3,,,20/12/2026
+NIU,Niue,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NOR,Norvegia,Alleati USA,no,0,0,0,,,,20,0,20,,,20/12/2026
+NCL,Nuova Caledonia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NZL,Nuova Zelanda,Alleati USA,no,0,0,0,,,,1,0,1,,,20/12/2026
+OMN,Oman,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+NLD,Paesi Bassi,Unione Europea,sì,9,0,14,StarCoder,"Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich",09/05/2023,9,0,9,,,20/12/2026
+BES,Paesi Bassi caraibici,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PAK,Pakistan,Altri,no,0,0,0,,,,8,0,8,,,20/12/2026
+PLW,Palau,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PSE,Palestina,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PAN,Panama,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PNG,Papua Nuova Guinea,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PRY,Paraguay,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PER,Perù,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+PCN,Pitcairn,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+PYF,Polinesia francese,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+POL,Polonia,Unione Europea,sì,5,0,6,Lapa LLM,"Ukrainian Catholic University,Igor Sikorsky Kyiv Polytechnic Institute,AGH University of Krakow,Lviv Polytechnic",25/10/2025,15,0,15,,,20/12/2026
+PRT,Portogallo,Unione Europea,sì,0,0,0,,,,13,0,13,,,20/12/2026
+PRI,Portorico,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+QAT,Qatar,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+GBR,Regno Unito,Alleati USA,no,42,1,114,DiffusionGemma 26B-A4B,DeepMind,10/06/2026,747,683,64,,,20/12/2026
+COD,Rep. Dem. del Congo,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+CAF,Repubblica Centrafricana,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+DOM,Repubblica Dominicana,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+REU,Riunione,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ROU,Romania,Unione Europea,sì,0,0,0,,,,1,0,1,,,20/12/2026
+RWA,Ruanda,Altri,no,0,0,0,,,,7,0,7,,,20/12/2026
+RUS,Russia,Russia,no,21,0,26,GigaEmbeddings,"Sber,Moscow Institute of Physics and Technology",25/09/2025,411,0,411,,,20/12/2026
+ESH,Sahara occidentale,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+KNA,Saint Kitts e Nevis,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+LCA,Saint Lucia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+VCT,Saint Vincent e Grenadine,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+BLM,Saint-Barthélemy,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+MAF,Saint-Martin (Francia),Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SPM,Saint-Pierre e Miquelon,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+WSM,Samoa,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ASM,Samoa americane,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SMR,San Marino,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SHN,"Sant'Elena, Ascensione e Tristan da Cunha",Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+VAT,Santa Sede (Stato della Città del Vaticano),Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SEN,Senegal,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SRB,Serbia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SYC,Seychelles,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SLE,Sierra Leone,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SGP,Singapore,Altri,no,27,1,42,MolmoAct 2,"Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",05/04/2026,19,0,19,,,20/12/2026
+SXM,Sint Maarten (Olanda),Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SYR,Siria,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SVK,Slovacchia,Unione Europea,sì,0,0,0,,,,2,0,2,,,20/12/2026
+SVN,Slovenia,Unione Europea,sì,0,0,0,,,,3,0,3,,,20/12/2026
+SOM,Somalia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ESP,Spagna,Unione Europea,sì,5,0,8,Brain2Qwerty,"Meta AI,Universite de Technologie de Compiègne – CNRS,Basque Center on Cognition",18/02/2025,59,0,59,,,20/12/2026
+LKA,Sri Lanka,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+USA,Stati Uniti,USA,no,656,127,1115,Muse Glimmer 1.5,Meta AI,18/12/2026,13343,11568,1775,,,20/12/2026
+ZAF,Sudafrica,BRICS+,no,0,0,0,,,,2,0,2,,,20/12/2026
+SDN,Sudan,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SSD,Sudan del sud,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SUR,Suriname,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SJM,Svalbard e Jan Mayen,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+SWE,Svezia,Unione Europea,sì,3,0,12,LearnLM-Tutor,"Google Research,Google DeepMind,Google,Arizona State University,Lund University,University of Oxford",14/05/2024,3,0,3,,,20/12/2026
+CHE,Svizzera,Altri,no,6,0,20,Apertus 8B,"ETH Zurich,Ecole Polytechnique F´ed´erale de Lausanne (EPFL),Swiss National Supercomputing Centre (CSCS),Swisscom",02/09/2025,8,0,8,,,20/12/2026
+STP,São Tomé e Príncipe,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TJK,Tagikistan,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TWN,Taiwan,Alleati USA,no,7,0,10,FoxBrain,Foxconn,10/03/2025,29,0,29,,,20/12/2026
+TZA,Tanzania,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ATF,Territori francesi meridionali,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+IOT,Territorio britannico dell'Oceano Indiano,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+THA,Thailandia,Altri,no,13,0,13,Typhoon 2.1 Gemma 4B,Typhoon / SCB 10X,05/05/2025,6,0,6,,,20/12/2026
+TLS,Timor Est,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TGO,Togo,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TKL,Tokelau,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TON,Tonga,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TTO,Trinidad e Tobago,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TUN,Tunisia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+TUR,Turchia,Alleati USA,no,0,0,0,,,,40,0,40,,,20/12/2026
+TKM,Turkmenistan,Altri,no,0,0,0,,,,1,0,1,,,20/12/2026
+TUV,Tuvalu,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+UKR,Ucraina,Altri,no,1,0,1,Lapa LLM,"Ukrainian Catholic University,Igor Sikorsky Kyiv Polytechnic Institute,AGH University of Krakow,Lviv Polytechnic",25/10/2025,2,0,2,,,20/12/2026
+UGA,Uganda,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+HUN,Ungheria,Unione Europea,sì,1,0,1,PULI GPTrio,Hungarian Research Centre for Linguistics,23/08/2023,4,0,4,,,20/12/2026
+URY,Uruguay,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+UZB,Uzbekistan,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+VUT,Vanuatu,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+VEN,Venezuela,Altri,no,0,0,0,,,,2,0,2,,,20/12/2026
+VNM,Vietnam,Altri,no,0,0,1,,,,4,0,4,,,20/12/2026
+WLF,Wallis e Futuna,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+YEM,Yemen,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ZMB,Zambia,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
+ZWE,Zimbabwe,Altri,no,0,0,0,,,,0,0,0,,,20/12/2026
