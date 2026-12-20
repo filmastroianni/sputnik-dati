@@ -5,7 +5,9 @@ Segnali dallo Sputnik - aggiornamento settimanale della mappa
 Scarica:
   - CelesTrak SATCAT (satelliti)  -> https://celestrak.org/pub/satcat.csv
   - Epoch AI, tutti i modelli     -> https://epoch.ai/data/all_ai_models.csv
-e genera dati/mappa_sputnik.csv, pronto per Datawrapper.
+e genera dati/mappa_sputnik.csv, pronto per Datawrapper,
+e dati/nuovi_modelli.csv con i modelli usciti negli ultimi 7 giorni
+(base per la rubrica "Nuovi modelli della settimana").
 
 Uso:  python script/aggiorna.py
 Funziona anche con file locali (per prove):
@@ -28,6 +30,10 @@ USCITA = DATI / "mappa_sputnik.csv"
 STORICO = DATI / "storico.csv"
 SOVRANAZIONALE = DATI / "sovranazionale.csv"
 NOTE = DATI / "note.csv"
+NUOVI = DATI / "nuovi_modelli.csv"
+
+# Finestra della rubrica "Nuovi modelli della settimana"
+GIORNI_NUOVI = 7
 
 URL_SATCAT = "https://celestrak.org/pub/satcat.csv"
 URL_EPOCH = "https://epoch.ai/data/all_ai_models.csv"   # tutti i modelli del database Epoch
@@ -188,6 +194,47 @@ def conta_llm(testo_epoch, oggi):
     return totali, ultimi12, ultimo, multinazionali, ai_tot
 
 
+def parametri_leggibili(testo):
+    """95200000000.0 -> '95,2 miliardi'."""
+    try:
+        n = float(testo)
+    except ValueError:
+        return testo
+    if n >= 1e12:
+        return f"{n / 1e12:.1f} mila miliardi".replace(".", ",")
+    if n >= 1e9:
+        return f"{n / 1e9:.1f} miliardi".replace(".", ",")
+    return f"{n / 1e6:.0f} milioni"
+
+
+def nuovi_modelli(testo_epoch, oggi):
+    """Modelli del database Epoch pubblicati negli ultimi GIORNI_NUOVI giorni."""
+    dal = oggi - timedelta(days=GIORNI_NUOVI)
+    righe = []
+    for r in csv.DictReader(io.StringIO(testo_epoch)):
+        d = data_iso(colonna(r, "Publication date"))
+        if d is None or d < dal or d > oggi:
+            continue
+        dominio = colonna(r, "Domain")
+        link = colonna(r, "Link").split()
+        righe.append({
+            "data": d.isoformat(),
+            "modello": colonna(r, "Model", "System"),
+            "organizzazione": colonna(r, "Organization"),
+            "paese": colonna(r, "Country (of organization)", "Country"),
+            "linguaggio": "sì" if "language" in dominio.lower() else "no",
+            "dominio": dominio,
+            "accesso": colonna(r, "Model accessibility"),
+            "parametri": parametri_leggibili(colonna(r, "Parameters")),
+            "modello_base": colonna(r, "Base model"),
+            "link_ufficiale": link[0] if link else "",
+            "verificato": "",
+            "note": "",
+        })
+    righe.sort(key=lambda x: (x["data"], x["modello"]), reverse=True)
+    return righe
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -200,7 +247,9 @@ def main():
     print("Scarico CelesTrak SATCAT...")
     sat_tot, sat_mega, sovra = conta_satelliti(scarica(args.satcat))
     print("Scarico Epoch AI...")
-    llm_tot, llm_12, llm_ult, llm_multi, ai_tot = conta_llm(scarica(args.epoch), oggi)
+    testo_epoch = scarica(args.epoch)
+    llm_tot, llm_12, llm_ult, llm_multi, ai_tot = conta_llm(testo_epoch, oggi)
+    nuovi = nuovi_modelli(testo_epoch, oggi)
 
     # Controllo di sicurezza: se un download è andato storto non sovrascrivo i dati buoni
     if sum(sat_tot.values()) < 1000 or sum(llm_tot.values()) < 10:
@@ -264,7 +313,17 @@ def main():
             w.writerow([f"satelliti {cod}", n])
         w.writerow(["LLM multinazionali", llm_multi])
 
+    # Nuovi modelli della settimana (la colonna "verificato" si compila a mano)
+    campi_nuovi = ["data", "modello", "organizzazione", "paese", "linguaggio", "dominio",
+                   "accesso", "parametri", "modello_base", "link_ufficiale", "verificato", "note"]
+    with open(NUOVI, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=campi_nuovi)
+        w.writeheader()
+        w.writerows(nuovi)
+
     print(f"\nFatto: {USCITA.relative_to(RADICE)}")
+    print(f"Nuovi modelli negli ultimi {GIORNI_NUOVI} giorni: {len(nuovi)} "
+          f"(file {NUOVI.relative_to(RADICE)})")
     print(f"Satelliti attivi assegnati a Paesi: {sum(sat_tot.values())} "
           f"(+ {sum(sovra.values())} sovranazionali)")
     print(f"LLM rilevanti dal {LLM_DAL:%d/%m/%Y}: {sum(llm_tot.values())} attribuzioni")
