@@ -1,5 +1,5 @@
 data,modello,organizzazione,paese,linguaggio,dominio,accesso,parametri,modello_base,link_ufficiale,verificato,note
-2026-12-18,Muse Glimmer 1.5 INT4,Meta AI,United States of America,sì,"Language,Multimodal,Vision,Video",Open weights (unrestricted),,Muse Glimmer 1.5,https://research.meta.ai/blog/muse-glimmer-1-5,,
-2026-12-18,Muse Glimmer 1.5,Meta AI,United States of America,sì,"Language,Multimodal,Vision,Video",Open weights (unrestricted),,,https://research.meta.ai/blog/muse-glimmer-1-5,,
+2026-12-18,Muse Glimmer 1.5 INT4,Meta AI,United States of America,sì,"Language,Multimodal,Vision,Video",Open weights (unrestricted),"30,0 miliardi",Muse Glimmer 1.5,https://research.meta.ai/blog/muse-glimmer-1-5,,
+2026-12-18,Muse Glimmer 1.5,Meta AI,United States of America,sì,"Language,Multimodal,Vision,Video",Open weights (unrestricted),"30,0 miliardi",,https://research.meta.ai/blog/muse-glimmer-1-5,,
 2026-12-17,Mistral 5 Nano Preview,"Mistral AI,Nvidia","France,United States of America",sì,"Language,Multimodal,Vision",Open weights (restricted use),"95,2 miliardi",,https://mistral.ai/news/mistral-5/,,
 2026-12-17,Mistral 5 Flash Preview,"Mistral AI,Nvidia","France,United States of America",sì,"Language,Multimodal,Vision",Open weights (restricted use),"422,1 miliardi",,https://mistral.ai/news/mistral-5/,,
